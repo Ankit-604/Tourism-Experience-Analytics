@@ -129,9 +129,17 @@ st.markdown(
         margin-top: .22rem;
     }
     .section-intro { color: var(--muted); margin: -.35rem 0 1.2rem; }
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] p,
+    [data-testid="stWidgetLabel"] label {
+        color: #263b45 !important;
+        opacity: 1 !important;
+    }
     div[data-testid="stTabs"] button[role="tab"] {
         border-radius: 10px 10px 0 0;
+        color: #425964 !important;
         font-weight: 650;
+        opacity: 1 !important;
     }
     div[data-testid="stTabs"] button[aria-selected="true"] {
         color: var(--teal);
