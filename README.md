@@ -5,6 +5,8 @@ An interactive machine-learning application for exploring tourism reviews, estim
 **Project author:** Ankit Kumar Sharma  
 **Repository:** [Ankit-604/Tourism-Experience-Analytics](https://github.com/Ankit-604/Tourism-Experience-Analytics)
 
+**Live application:** [Open Tourism Experience Analytics](https://tourism-experience-analytics-1.streamlit.app/)
+
 ## What the application does
 
 - **Rating forecast:** estimates an attraction's rating from its visit date, visitor mode, attraction, and location identifiers.
@@ -84,7 +86,7 @@ python -m pip install jupyter
 python -m jupyter notebook
 ```
 
-The serialized models use scikit-learn and joblib. If you retrain and replace the model files, use a scikit-learn version compatible with the one used to create those files.
+The saved regression and classification models were created with scikit-learn 1.7.2. The exact version is pinned in `requirements.txt` because scikit-learn model files are not guaranteed to load across versions. If you retrain and replace the model files, update the dependency pin to match the version used to create them.
 
 ## Technology
 
