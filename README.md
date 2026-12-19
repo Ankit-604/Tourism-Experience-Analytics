@@ -7,6 +7,8 @@ An interactive machine-learning application for exploring tourism reviews, estim
 
 **Live application:** [Open Tourism Experience Analytics](https://tourism-experience-analytics-1.streamlit.app/)
 
+**Streamlit Community Cloud:** Set the app's Python version to **3.12** in its advanced settings, then reboot it. The saved model artifacts were created with scikit-learn 1.7.2, which is pinned in `requirements.txt`; the published Linux wheel for this version supports Python 3.12, not the Python 3.14 runtime shown in the startup error.
+
 ## What the application does
 
 - **Rating forecast:** estimates an attraction's rating from its visit date, visitor mode, attraction, and location identifiers.
@@ -86,7 +88,7 @@ python -m pip install jupyter
 python -m jupyter notebook
 ```
 
-The saved regression and classification models were created with scikit-learn 1.7.2. The exact version is pinned in `requirements.txt` because scikit-learn model files are not guaranteed to load across versions. If you retrain and replace the model files, update the dependency pin to match the version used to create them.
+The saved regression and classification models were created with scikit-learn 1.7.2. The exact version is pinned in `requirements.txt` because scikit-learn model files are not guaranteed to load across versions. For Streamlit Community Cloud, use Python 3.12. If you retrain and replace the model files, update the dependency pin to match the version used to create them.
 
 ## Technology
 
